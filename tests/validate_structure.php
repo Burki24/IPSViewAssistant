@@ -166,6 +166,6 @@ assertTest(str_contains($gitmodules, 'url = https://github.com/symcon/SymconStub
 $testsWorkflow = (string) file_get_contents($root . '/.github/workflows/tests.yml');
 $styleWorkflow = (string) file_get_contents($root . '/.github/workflows/style.yml');
 assertTest(str_contains($testsWorkflow, 'Symcon_ModuleCI/php-tests@v1.0.0'), 'Shared tests are not pinned to v1.0.0.');
-assertTest(str_contains($styleWorkflow, 'Symcon_ModuleCI/style@v1.0.0'), 'Shared style is not pinned to v1.0.0.');
+assertTest(str_contains($styleWorkflow, 'Symcon_ModuleCI/style@v1.2.0'), 'Shared style is not pinned to v1.2.0.');
 
 echo "Repository structure tests passed.\n";

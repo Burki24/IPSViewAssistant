@@ -37,7 +37,7 @@ Lies zuerst `../SymconDevelopment/AGENTS.md` und die für die Aufgabe relevanten
 
 - Der lokale Gesamteinstieg ist `php tests/run.php`. Er umfasst Struktur und Helper-Integrität, Theme- und Farbabbildung, Vorschau, Effekte, Typografie, Style Profile V1, Hintergründe, Startcheck, Dokumenterzeugung, bestehende Views, Modulintegration und Metadatenpflege.
 - Führe bei Änderungen zuerst den kleinsten betroffenen Test und anschließend `php tests/run.php` aus. Tests dürfen keine lizenzierte IPSView-Installation oder reale Symcon-Instanz voraussetzen, sofern nicht ausdrücklich eine Praxisabnahme beauftragt ist.
-- Verbindliche CI-Checks sind `tests` und `style` aus `Symcon_ModuleCI` v1.0.0. Die maßgebliche Plattformprüfung läuft mit PHP 8.5.
+- Die verbindlichen CI-Checks verwenden `Symcon_ModuleCI/php-tests@v1.0.0` für `tests` und `Symcon_ModuleCI/style@v1.2.0` für `style`. Die maßgebliche Plattformprüfung läuft mit PHP 8.5.
 - Stub- und Offline-Tests ersetzen keine erforderliche Praxisprüfung in Symcon und IPSView. Änderungen an Dokumenterzeugung, Überschreiben, Designkopien, Medien oder Designer-Übergabe benötigen bei entsprechendem Risiko zusätzlich eine Prüfung mit einer dafür vorgesehenen Test-View.
 
 ## Branch- und Release-Modell
