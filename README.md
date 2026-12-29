@@ -9,6 +9,12 @@
 
 [![PayPal.Me](https://img.shields.io/badge/PayPal-Me-lightblue.svg)](#spenden)
 
+> **Die aktive Weiterentwicklung wurde am 29. Dezember 2026 eingestellt.**
+> Der Assistant arbeitet mit Views im **IPSView-6.5-Format**. Verwende ihn weder für native IPSView-7-Views noch für Designkopien, die inzwischen im 7er-Format gespeichert wurden.
+> Bereits exportierte **Style Profiles V1** lassen sich in kompatiblen Modulen wie OpenCalendar auch ohne installierten Assistant verwenden.
+
+[Projektentscheidung und Wiederverwendung](docs/adr/0001-entwicklungsstopp.md) · [Änderungsverlauf](CHANGELOG.md)
+
 ![IPSViewAssistant – Deine View. Dein Design.](docs/images/ipsviewassistant-readme-hero.png)
 
 IPSView Assistant erleichtert das Erstellen und Gestalten von IPSView-Projekten direkt in Symcon.
@@ -36,6 +42,6 @@ Debug-Ausgaben im Symcon-Debugfenster erläutern Aktionen und Ergebnisse auf Deu
 
 ## Spenden
 
-Mit einer freiwilligen Spende kannst du die Weiterentwicklung dieses Projekts unterstützen.
+Wenn dir der IPSView Assistant geholfen hat, kannst du dich mit einer freiwilligen Spende bedanken.
 
 [![PayPal.Me](https://img.shields.io/badge/PayPal-Me-lightblue.svg)](https://www.paypal.me/BurkhardKneiseler)

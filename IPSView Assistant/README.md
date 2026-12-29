@@ -1,5 +1,8 @@
 # IPSView Assistant
 
+> **Die aktive Weiterentwicklung wurde am 29. Dezember 2026 eingestellt.**
+> Diese Anleitung gilt für das **IPSView-6.5-Dokumentformat**. Der Assistant erkennt das native IPSView-7-Format nicht zuverlässig. Verwende solche Views weder als Quelle noch als Ziel beim Überschreiben oder Aktualisieren einer Designkopie.
+
 Der **IPSView Assistant** erleichtert das Erstellen und Gestalten von IPSView-Projekten direkt in Symcon. Neue Views werden mit einer Hauptseite und einem frei wählbaren Design angelegt. Das Design einer bestehenden View kann auf eine separate Kopie übertragen werden, ohne das Original zu verändern.
 
 ### Inhaltsverzeichnis
@@ -326,6 +329,8 @@ Unter **Anwenden auf** lässt sich auswählen, ob die Änderung nur die **Haupts
 Die Bildanordnung kann auf **Kacheln**, **Zentriert** oder **Strecken** gesetzt werden. Identische bereits eingebettete Bilder werden wiederverwendet und auch bei mehreren Seiten nur einmal gespeichert.
 
 #### 6.9 Style Profile V1 exportieren und importieren
+
+Ein bereits gespeichertes **Style Profile V1** kannst du unabhängig vom Assistant weiterverwenden. Wähle beispielsweise in der **Kalender Ansicht** von OpenCalendar unter **IPSView → Stilquelle** die Option **Stilprofil** und das zugehörige Dokumentmedium. Bewahre dieses Medium auf, solange eine Ansicht darauf zugreift. Eine **Color Palette V1** enthält nur Farben und eignet sich dafür nicht.
 
 Der aufklappbare Bereich **Stilprofile** im Expertenmodus stellt das universelle Austauschformat **Style Profile V1** bereit. Das Profil ist unabhängig von den internen Theme-Nummern des Assistants und enthält einen vollständigen, validierten Snapshot der portablen Designwerte. Dadurch kann ein im Assistant erstellter Stil beispielsweise von OpenCalendar oder einem anderen Consumer des gemeinsamen `IPSViewStyleConfigurationHelper` verwendet werden.
 
