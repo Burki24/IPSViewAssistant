@@ -11,9 +11,9 @@ Die Dateien in diesem Verzeichnis stammen aus dem gemeinsamen Repository
 | `IPSViewControlThemeHelper.php` | 1.0.3 | `7be5f3300ebf0562f818b050a53cfa67d7631a30e3d62f1ab41525501604fac6` |
 | `IPSViewStylePresetHelper.php` | 1.0.1 | `770bfc48051a908b55e931f6d4eba6e8984ba73b4aa78cd987470006c7b3a9e7` |
 | `IPSViewFontCatalogHelper.php` | 1.1.0 | `cddb6f51b2d4ceb76d8b291204d26fa17d7ccf4711c3f4f462ec7f73f5514c25` |
-| `IPSViewStyleConfigurationHelper.php` | 1.1.3 | `82589e20672d89c6bb650eb98027ac81c32fa66c87c438823de5e930db1511d4` |
+| `IPSViewStyleConfigurationHelper.php` | 1.1.4 | `a670ac8046482721068af1af3ea56b31f4ec36848b7825feaa818469cfc5b1b4` |
 | `HelperTranslationHelper.php` | 1.0.2 | `7c0184b51923e3f4f78fb150d403ea092b0117b0b01fb5c04fdc4568b269ebdd` |
 | `IPSViewStyleProfileHelper.php` | 1.0.1 | `eca6aa486d60b0db11cc7db0b486dc5b1723c49e26c23fe72465a33cf73f453d` |
-| `IPSViewStyleHelper.php` | 1.6.12 | `8ed3d0674b102d157c6bb64373f84ec98d45c524c9fee1309195314a8b14bbaa` |
+| `IPSViewStyleHelper.php` | 1.6.13 | `6b4d0e8977be1a74449e651543092e9a2175643c632fc15b16b49e4d99b2642c` |
 
 Die Kopien werden bewusst mit der Library ausgeliefert; zur Laufzeit besteht keine externe Abhängigkeit.
